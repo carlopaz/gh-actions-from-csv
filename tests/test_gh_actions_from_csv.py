@@ -9,7 +9,13 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from gh_actions_from_csv import CsvWorkflowError, build_jobs, convert, read_rows, render_workflow
+from gh_actions_from_csv import (
+    CsvWorkflowError,
+    build_jobs,
+    convert,
+    read_rows,
+    render_workflow,
+)
 
 EXAMPLE = ROOT / "examples" / "ci.csv"
 
