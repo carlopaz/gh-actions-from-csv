@@ -1,0 +1,6 @@
+job,step_name,uses,run,with,runs_on,needs
+build,Checkout,actions/checkout@v7,,,ubuntu-latest,
+build,Setup Python,actions/setup-python@v7,,python-version=3.12;cache=pip,,
+build,Lint,,ruff check .,,,
+build,Tests,,python -m pytest -q,,,
+package,Resumen,,"python -c ""print('listo para publicar')""",,ubuntu-latest,build
