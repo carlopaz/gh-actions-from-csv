@@ -27,7 +27,7 @@ python gh_actions_from_csv.py examples/ci.csv --on push,workflow_dispatch
 
 Opciones: `-o/--output` (por defecto `.github/workflows/ci.yml`), `--name` y `--on` (eventos separados por coma; por defecto `push,pull_request`).
 
-El YAML generado usa comillas dobles compatibles con JSON para los escalares, por lo que los comandos con `"", `$` o `:` no rompen el archivo. Los comandos multilínea se emiten como bloque literal (`run: |`).
+El YAML generado usa comillas dobles compatibles con JSON para los escalares, por lo que los comandos con `"`, `$` o `:` no rompen el archivo. Los comandos multilínea se emiten como bloque literal (`run: |`).
 
 ## Validaciones
 
