@@ -1,0 +1,2 @@
+# El CLI no requiere dependencias externas; PyYAML se usa solo en los tests.
+PyYAML>=6.0
